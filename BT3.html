@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập 3 - Đồng Hồ Đếm Ngược</title>
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">Bài Tập Web</div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Trang Chủ</a></li>
+                    <li><a href="baitap01.html">Bài Tập 1</a></li>
+                    <li><a href="baitap02.html">Bài Tập 2</a></li>
+                    <li><a href="baitap03.html" class="active">Bài Tập 3</a></li>
+                    <li><a href="about.html">Giới Thiệu</a></li>
+                    <li><a href="contact.html">Liên Hệ</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="timer-container">
+                <h1>Đồng Hồ Đếm Ngược</h1>
+                <div id="timer" class="timer-display">10:00</div>
+                <div class="timer-controls">
+                    <button id="startBtn" class="btn">Bắt Đầu</button>
+                    <button id="resetBtn" class="btn btn-secondary">Đặt Lại</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h2>Hết Giờ!</h2>
+            <p>Thời gian đếm ngược đã kết thúc.</p>
+            <button id="closeModal" class="btn">Đóng</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bài Tập Web. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Bài Tập Web</title>
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">Bài Tập Web</div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Trang Chủ</a></li>
+                    <li><a href="baitap01.html">Bài Tập 1</a></li>
+                    <li><a href="baitap02.html">Bài Tập 2</a></li>
+                    <li><a href="baitap03.html">Bài Tập 3</a></li>
+                    <li><a href="about.html">Giới Thiệu</a></li>
+                    <li><a href="contact.html" class="active">Liên Hệ</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="contact-section">
+                <h1>Liên Hệ</h1>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Thông Tin Liên Hệ</h2>
+                        <div class="contact-item">
+                            <div class="icon-mail"></div>
+                            <div>
+                                <h3>Email</h3>
+                                <p>student@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-phone"></div>
+                            <div>
+                                <h3>Điện Thoại</h3>
+                                <p>+84 123 456 789</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-map-pin"></div>
+                            <div>
+                                <h3>Địa Chỉ</h3>
+                                <p>Trường Đại học, Thành phố, Việt Nam</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h2>Gửi Tin Nhắn</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="contactName">Họ và Tên:</label>
+                                <input type="text" id="contactName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email:</label>
+                                <input type="email" id="contactEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Tin Nhắn:</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-submit">Gửi Tin Nhắn</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bài Tập Web. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
